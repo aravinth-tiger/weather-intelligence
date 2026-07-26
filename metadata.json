@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Clean minimalism weather dashboard with 7-day forecast and smart planning tips powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
