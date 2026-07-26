@@ -17,8 +17,8 @@ WORKDIR /app
 # Copy dependency manifestations
 COPY package*.json ./
 
-# Install dependencies cleanly
-RUN npm ci
+# Install dependencies
+RUN npm install
 
 # Copy full application source code
 COPY . .
